@@ -1,0 +1,31 @@
+# Compiled Java files
+*.class
+
+# Build output
+out/
+bin/
+target/
+
+# Saved passenger data (generated at runtime)
+passengers.txt
+
+# IDE folders and files
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+nbproject/
+build/
+dist/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temp files
+*.log
+*.tmp
+*.bak
