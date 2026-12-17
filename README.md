@@ -33,8 +33,6 @@ Airport Boarding Manager simulates how an airport gate handles passengers. It st
 
 ## Boarding Flow
 
-## Boarding Flow
-
 ```mermaid
 flowchart LR
     A([Passenger added]) --> B{VIP?}
